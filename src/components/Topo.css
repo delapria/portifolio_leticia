@@ -123,6 +123,12 @@
   box-shadow: var(--sombra);
 }
 
+/* Enquadra o rosto e a caneta de laser dentro do arco */
+.topo-foto img {
+  object-position: 50% 18%;
+  background: var(--cor-fundo-claro);
+}
+
 .topo-foto-vazia {
   display: flex;
   flex-direction: column;

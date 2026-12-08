@@ -42,10 +42,10 @@ export const perfil: Perfil = {
   telefoneDigitos,
   email: 'leticia-duarte89@hotmail.com',
   instagram: 'leticiadelapria25',
-  areaAtendimento: 'Maringá e região – PR [SUBSTITUIR]',
+  areaAtendimento: 'Maringá e região – PR',
 
-  foto: '',
-  fotoAlt: 'Foto da enfermeira Letícia Delapria',
+  foto: '/leticia.jpg',
+  fotoAlt: 'Enfermeira Letícia Delapria segurando a caneta de laserterapia',
 };
 
 const semMarca = (texto: string): string => texto.replace(/\s*\[SUBSTITUIR\]/, '');

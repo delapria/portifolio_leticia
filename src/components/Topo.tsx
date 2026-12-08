@@ -48,7 +48,7 @@ export default function Topo() {
         <figure className="topo-foto" data-reveal="escala" style={{ '--i': 2 }}>
           <div className="topo-foto-halo" aria-hidden="true" />
           {perfil.foto ? (
-            <img src={perfil.foto} alt={perfil.fotoAlt} width="420" height="520" />
+            <img src={perfil.foto} alt={perfil.fotoAlt} width="1086" height="1448" />
           ) : (
             <div className="topo-foto-vazia" role="img" aria-label="Espaço reservado para a foto da profissional">
               <Logo tamanho={96} />

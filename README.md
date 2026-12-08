@@ -16,7 +16,7 @@ npm run typecheck  # só checa os tipos
 - **Dados da profissional e links:** `src/data/perfil.ts`
 - **Cores e fontes:** `src/styles/variables.css`
 - **Textos de cada seção:** `src/components/<Seção>.tsx`
-- **Foto:** coloque o arquivo em `public/` (ex.: `public/leticia.jpg`) e preencha `foto: '/leticia.jpg'` em `perfil.ts`.
+- **Foto:** `public/leticia.jpg`. Para trocar, substitua o arquivo ou mude o campo `foto` em `perfil.ts`. O enquadramento fica em `object-position` no `Topo.css`.
 
 ## Campos marcados com [SUBSTITUIR]
 
@@ -25,10 +25,8 @@ Todos estão em `src/data/perfil.ts`:
 | Campo | Valor de exemplo |
 |---|---|
 | `registro` | COREN-PR 000.000 [SUBSTITUIR] |
-| `areaAtendimento` (também usado no link do Google Maps) | Maringá e região – PR [SUBSTITUIR] |
 
 Também vale conferir:
 
-- `foto`: está vazio, então a página mostra um espaço reservado.
 - Se o número `(44) 9 9909-5414` tem mesmo WhatsApp.
 - A lista de indicações em `src/components/Indicacoes.tsx` (escrita para laserterapia na enfermagem).
