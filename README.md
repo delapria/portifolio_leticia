@@ -25,8 +25,8 @@ Todos estão em `src/data/perfil.ts`:
 | Campo | Valor de exemplo |
 |---|---|
 | `registro` | COREN-PR 000.000 [SUBSTITUIR] |
-
+ 
 Também vale conferir:
-
+ 
 - Se o número `(44) 9 9909-5414` tem mesmo WhatsApp.
 - A lista de indicações em `src/components/Indicacoes.tsx` (escrita para laserterapia na enfermagem).
