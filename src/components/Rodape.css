@@ -1,0 +1,44 @@
+.rodape {
+  background: #2e2335;
+  color: #e6dde9;
+  padding: 40px 0 120px; /* espaço extra para o botão fixo no celular */
+  font-size: 0.95rem;
+}
+
+.rodape-conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rodape .logo {
+  color: var(--cor-secundaria);
+}
+
+.rodape p {
+  margin: 0 0 0.4em;
+}
+
+.rodape-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.rodape-aviso,
+.rodape-copy {
+  color: #c9bccf;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .rodape {
+    padding-bottom: 40px;
+  }
+
+  .rodape-conteudo {
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+  }
+}

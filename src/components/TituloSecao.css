@@ -1,0 +1,27 @@
+.titulo-secao {
+  margin-bottom: clamp(32px, 6vw, 56px);
+}
+
+.titulo-secao--centro {
+  text-align: center;
+}
+
+.titulo-secao--centro .intro {
+  margin-inline: auto;
+}
+
+.titulo-feixe {
+  display: block;
+  width: min(220px, 60%);
+  height: 3px;
+  margin: 0.4rem 0 1.4rem;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--cor-destaque), var(--cor-principal) 45%, transparent);
+  box-shadow: 0 0 14px 1px rgba(159, 116, 174, 0.55);
+}
+
+.titulo-secao--centro .titulo-feixe {
+  margin-inline: auto;
+  background: linear-gradient(90deg, transparent, var(--cor-principal) 30%, var(--cor-destaque) 50%, var(--cor-principal) 70%, transparent);
+  transform-origin: center;
+}

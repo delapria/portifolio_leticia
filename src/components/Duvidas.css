@@ -1,0 +1,81 @@
+.duvidas {
+  background: var(--cor-fundo-claro);
+}
+
+.duvidas-container {
+  max-width: 800px;
+}
+
+.acordeao {
+  display: grid;
+  gap: 12px;
+}
+
+.acordeao-item {
+  border-radius: var(--raio);
+  background: #fff;
+  border: 1px solid rgba(205, 182, 213, 0.8);
+  transition: box-shadow 300ms var(--ease), border-color 300ms;
+}
+
+.acordeao-item.aberto {
+  border-color: var(--cor-principal);
+  box-shadow: 0 0 0 4px rgba(205, 182, 213, 0.35), var(--sombra);
+}
+
+.acordeao-titulo {
+  margin: 0;
+  font-size: inherit;
+}
+
+.acordeao-titulo button {
+  display: flex;
+  width: 100%;
+  min-height: 60px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--fonte-texto);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--cor-texto);
+  border-radius: var(--raio);
+}
+
+.acordeao-seta {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: var(--cor-destaque);
+  transition: transform 300ms var(--ease);
+}
+
+.aberto .acordeao-seta {
+  transform: rotate(180deg);
+}
+
+/* Altura animada com grid 0fr -> 1fr */
+.acordeao-painel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 350ms var(--ease);
+}
+
+.aberto .acordeao-painel {
+  grid-template-rows: 1fr;
+}
+
+.acordeao-conteudo {
+  overflow: hidden;
+}
+
+.acordeao-conteudo p {
+  margin: 0;
+  padding: 0 20px 20px;
+  color: var(--cor-texto-suave);
+}

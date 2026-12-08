@@ -1,0 +1,67 @@
+.indicacoes {
+  background: linear-gradient(180deg, var(--cor-fundo), var(--cor-fundo-claro));
+}
+
+.indicacoes-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 18px;
+}
+
+.indicacao-card {
+  position: relative;
+  overflow: hidden;
+  padding: 26px 24px 22px;
+  border-radius: var(--raio);
+  background: #fff;
+  border: 1px solid rgba(205, 182, 213, 0.7);
+  box-shadow: 0 6px 20px -14px rgba(110, 74, 128, 0.5);
+  transition: box-shadow 300ms var(--ease), border-color 300ms;
+}
+
+.indicacao-card:hover {
+  border-color: var(--cor-principal);
+  box-shadow: var(--sombra);
+}
+
+.indicacao-card h3 {
+  font-size: 1.55rem;
+  margin-bottom: 0.4em;
+}
+
+.indicacao-card p {
+  margin: 0;
+  color: var(--cor-texto-suave);
+}
+
+/* Ponto de luz no canto do card que acende ao aparecer */
+.indicacao-brilho {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(205, 182, 213, 0.9), transparent 70%);
+  opacity: 0;
+  transition: opacity 700ms var(--ease) 200ms;
+}
+
+.indicacao-card.visivel .indicacao-brilho,
+html:not(.js-reveal) .indicacao-brilho {
+  opacity: 1;
+}
+
+@media (min-width: 640px) {
+  .indicacoes-lista {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 980px) {
+  .indicacoes-lista {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

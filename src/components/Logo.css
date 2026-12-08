@@ -1,0 +1,33 @@
+.logo {
+  position: relative;
+  display: inline-block;
+  width: calc(var(--tam) * 0.95);
+  height: calc(var(--tam) * 1.05);
+  font-family: var(--fonte-titulo);
+  font-weight: 500;
+  color: var(--cor-principal);
+  line-height: 1;
+}
+
+.logo-l,
+.logo-d {
+  position: absolute;
+  font-size: var(--tam);
+}
+
+.logo-l {
+  left: 0;
+  top: 0;
+}
+
+.logo-d {
+  left: calc(var(--tam) * 0.34);
+  top: calc(var(--tam) * 0.22);
+}
+
+.logo-estrela {
+  position: absolute;
+  width: calc(var(--tam) * 0.14);
+  left: calc(var(--tam) * 0.34);
+  bottom: calc(var(--tam) * -0.02);
+}

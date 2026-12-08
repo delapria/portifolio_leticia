@@ -1,0 +1,27 @@
+/* Paleta tirada do cartão de visita. Troque aqui para mudar o site inteiro. */
+:root {
+  --cor-principal: #9f74ae;      /* lilás do logo */
+  --cor-secundaria: #cdb6d5;     /* lilás claro das linhas */
+  --cor-destaque: #6e4a80;       /* lilás escuro: texto e botões com bom contraste */
+  --cor-fundo: #eae6e3;          /* off-white do cartão */
+  --cor-fundo-claro: #f6f3f1;
+  --cor-texto: #3b2e42;
+  --cor-texto-suave: #5e4f66;
+  --cor-creme: #f4f0ec;          /* creme do logo sobre o lilás */
+  --cor-whatsapp: #1f7a4a;
+
+  --fonte-titulo: 'Cormorant Garamond', 'Times New Roman', serif;
+  --fonte-texto: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --raio: 18px;
+  --raio-pill: 999px;
+  --sombra: 0 10px 30px -12px rgba(110, 74, 128, 0.35);
+  --brilho: 0 0 40px rgba(205, 182, 213, 0.9);
+
+  --largura-max: 1120px;
+  --gutter: 20px;
+  --secao-espaco: clamp(64px, 10vw, 120px);
+
+  --dur: 600ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

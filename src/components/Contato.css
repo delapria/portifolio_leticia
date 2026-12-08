@@ -1,0 +1,122 @@
+/* Seção final no lilás do cartão, com texto creme (como a frente do cartão). */
+.contato {
+  overflow: hidden;
+  background: linear-gradient(160deg, #7d5590, var(--cor-destaque) 55%, #5a3b6a);
+  color: var(--cor-creme);
+  text-align: center;
+}
+
+.contato-luz {
+  position: absolute;
+  left: 50%;
+  top: -180px;
+  width: 700px;
+  height: 500px;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse, rgba(255, 255, 255, 0.28), transparent 65%);
+  pointer-events: none;
+}
+
+.contato-container {
+  position: relative;
+  max-width: 820px;
+}
+
+.contato-eyebrow {
+  color: var(--cor-creme);
+}
+
+.contato-eyebrow::before {
+  background: var(--cor-creme);
+}
+
+.contato h2 {
+  color: #fff;
+  font-size: clamp(2.3rem, 7vw, 3.6rem);
+}
+
+.contato-intro {
+  max-width: 46ch;
+  margin: 0 auto 2rem;
+  font-size: 1.1rem;
+}
+
+.contato-btn {
+  background: #fff;
+  color: var(--cor-whatsapp);
+  font-size: 1.1rem;
+  min-height: 60px;
+  padding-inline: 2em;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.35);
+}
+
+.contato-btn:hover {
+  box-shadow: 0 0 60px rgba(255, 255, 255, 0.6);
+}
+
+.contato :focus-visible {
+  outline-color: #fff;
+}
+
+.contato-canais {
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  text-align: left;
+}
+
+.contato-canal {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 64px;
+  padding: 12px 16px;
+  border-radius: var(--raio);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  text-decoration: none;
+  transition: background 250ms;
+  word-break: break-word;
+}
+
+.contato-canal:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.contato-canal-icone {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--cor-creme);
+  color: var(--cor-destaque);
+}
+
+.contato-canal-icone svg {
+  width: 22px;
+  height: 22px;
+}
+
+.contato-canal-rotulo {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cor-creme);
+}
+
+.contato-canal-valor {
+  display: block;
+  font-weight: 600;
+}
+
+@media (min-width: 700px) {
+  .contato-canais {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

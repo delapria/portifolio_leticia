@@ -1,0 +1,42 @@
+.whats-fixo {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 56px;
+  border-radius: var(--raio-pill);
+  background: var(--cor-whatsapp);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.45);
+  transform: translateY(140%);
+  opacity: 0;
+  transition: transform 400ms var(--ease), opacity 400ms var(--ease);
+}
+
+.whats-fixo svg {
+  width: 24px;
+  height: 24px;
+}
+
+.whats-fixo--visivel {
+  transform: none;
+  opacity: 1;
+}
+
+.whats-fixo:focus-visible {
+  outline-color: var(--cor-texto);
+}
+
+/* No computador o botão do topo e o contato já bastam */
+@media (min-width: 768px) {
+  .whats-fixo {
+    display: none;
+  }
+}
