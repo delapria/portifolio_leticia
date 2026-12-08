@@ -9,76 +9,55 @@
   max-width: 52ch;
 }
 
-/* Ilustração: ponteira emitindo luz sobre a pele */
+/* Ilustração: caneta de laser emitindo luz sobre a pele (CanetaLaser.tsx) */
 .oquee-visual {
-  position: relative;
-  height: 280px;
-  max-width: 360px;
+  max-width: 400px;
   width: 100%;
   margin: 0 auto;
   border-radius: var(--raio);
-  background: radial-gradient(circle at 50% 70%, rgba(205, 182, 213, 0.5), transparent 65%);
+  background: radial-gradient(circle at 42% 75%, rgba(205, 182, 213, 0.55), transparent 65%);
 }
 
-.oquee-ponteira {
-  position: absolute;
-  left: 50%;
-  top: 10px;
-  width: 34px;
-  height: 90px;
-  transform: translateX(-50%);
-  border-radius: 10px 10px 16px 16px;
-  background: linear-gradient(180deg, var(--cor-destaque), var(--cor-principal));
+.caneta {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
 }
 
-.oquee-raio {
-  position: absolute;
-  left: 50%;
-  top: 96px;
-  width: 90px;
-  height: 120px;
-  transform: translateX(-50%);
-  clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(205, 182, 213, 0.6));
-  filter: blur(2px);
-  animation: raio-brilha 3s ease-in-out infinite;
+.caneta-feixe {
+  animation: feixe-brilha 3s ease-in-out infinite;
 }
 
-@keyframes raio-brilha {
-  0%, 100% { opacity: 0.6; }
-  50% { opacity: 1; }
+.caneta-ponto {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ponto-pulsa 1.5s ease-in-out infinite;
 }
 
-.oquee-pele {
-  position: absolute;
-  left: 8%;
-  right: 8%;
-  bottom: 30px;
-  height: 34px;
-  border-radius: 14px;
-  background: linear-gradient(180deg, #e9cfc4, #dcb7a8);
-}
-
-.oquee-onda {
-  position: absolute;
-  left: 50%;
-  bottom: 64px;
-  width: 60px;
-  height: 30px;
-  border: 2px solid var(--cor-principal);
-  border-bottom: none;
-  border-radius: 60px 60px 0 0;
-  transform: translateX(-50%) scale(0.6);
+.caneta-onda {
+  transform-box: fill-box;
+  transform-origin: center bottom;
   opacity: 0;
   animation: onda 3s ease-out infinite;
 }
 
-.oquee-onda--2 { animation-delay: 1s; }
-.oquee-onda--3 { animation-delay: 2s; }
+.caneta-onda--2 { animation-delay: 1s; }
+.caneta-onda--3 { animation-delay: 2s; }
+
+@keyframes feixe-brilha {
+  0%, 100% { opacity: 0.65; }
+  50% { opacity: 1; }
+}
+
+@keyframes ponto-pulsa {
+  0%, 100% { transform: scale(0.8); opacity: 0.8; }
+  50% { transform: scale(1.25); opacity: 1; }
+}
 
 @keyframes onda {
-  0% { transform: translateX(-50%) scale(0.6); opacity: 0.9; }
-  100% { transform: translateX(-50%) scale(3.5); opacity: 0; }
+  0% { transform: scale(0.5); opacity: 0.9; }
+  100% { transform: scale(3); opacity: 0; }
 }
 
 @media (min-width: 900px) {

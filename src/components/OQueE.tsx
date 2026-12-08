@@ -1,5 +1,6 @@
 import { useReveal } from '../hooks/useReveal.ts';
 import TituloSecao from './TituloSecao.tsx';
+import CanetaLaser from './CanetaLaser.tsx';
 import './OQueE.css';
 
 export default function OQueE() {
@@ -22,13 +23,8 @@ export default function OQueE() {
           </div>
         </div>
 
-        <div className="oquee-visual" data-reveal="luz" aria-hidden="true">
-          <span className="oquee-ponteira" />
-          <span className="oquee-raio" />
-          <span className="oquee-onda oquee-onda--1" />
-          <span className="oquee-onda oquee-onda--2" />
-          <span className="oquee-onda oquee-onda--3" />
-          <span className="oquee-pele" />
+        <div className="oquee-visual" data-reveal="luz">
+          <CanetaLaser />
         </div>
       </div>
     </section>
