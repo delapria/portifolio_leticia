@@ -25,7 +25,6 @@ Todos estão em `src/data/perfil.ts`:
 | Campo | Valor de exemplo |
 |---|---|
 | `registro` | COREN-PR 000.000 [SUBSTITUIR] |
-| `email` | contato@exemplo.com [SUBSTITUIR] |
 | `areaAtendimento` (também usado no link do Google Maps) | Maringá e região – PR [SUBSTITUIR] |
 
 Também vale conferir:

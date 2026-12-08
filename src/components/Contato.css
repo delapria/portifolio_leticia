@@ -22,11 +22,12 @@
   max-width: 820px;
 }
 
-.contato-eyebrow {
+/* .contato na frente para vencer o .eyebrow do global.css, que carrega depois */
+.contato .contato-eyebrow {
   color: var(--cor-creme);
 }
 
-.contato-eyebrow::before {
+.contato .contato-eyebrow::before {
   background: var(--cor-creme);
 }
 

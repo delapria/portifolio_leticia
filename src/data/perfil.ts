@@ -40,7 +40,7 @@ export const perfil: Perfil = {
 
   telefoneExibicao: '(44) 9 9909-5414',
   telefoneDigitos,
-  email: 'contato@exemplo.com [SUBSTITUIR]',
+  email: 'leticia-duarte89@hotmail.com',
   instagram: 'leticiadelapria25',
   areaAtendimento: 'Maringá e região – PR [SUBSTITUIR]',
 
